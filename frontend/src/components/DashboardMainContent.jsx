@@ -72,10 +72,10 @@ const DashboardMainContent = ({ activeTab }) => {
             <div className="text-6xl font-bold text-green-600 mb-2">5</div>
             <p className="text-gray-700 font-medium">Messages</p>
           </Card>
-        </div>
+      </div>
 
-        {/* Bulk Messaging Section */}
-        <div className="mb-8">
+      {/* Bulk Messaging Section */}
+      <div className="mb-8">
           <div className="flex items-center space-x-3 mb-6">
             <div className="w-6 h-6 rounded-lg bg-blue-100 flex items-center justify-center">
               <MessageCircle className="w-4 h-4 text-blue-600" />
