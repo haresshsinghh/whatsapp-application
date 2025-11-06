@@ -7,9 +7,9 @@ import DashboardContent from '../components/DashboardContent';
 const DashboardPage = () => {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('dashboard');
+  const [activeSubTab, setActiveSubTab] = useState(null);
 
   useEffect(() => {
-    // Check authentication
     const isAuthenticated = localStorage.getItem('isAuthenticated');
     if (!isAuthenticated) {
       navigate('/login');
@@ -18,21 +18,20 @@ const DashboardPage = () => {
 
   return (
     <div className="flex h-screen bg-gray-50 overflow-hidden">
-      {/* Sidebar */}
-      <DashboardSidebar activeTab={activeTab} setActiveTab={setActiveTab} />
+      <DashboardSidebar 
+        activeTab={activeTab} 
+        setActiveTab={setActiveTab}
+        activeSubTab={activeSubTab}
+        setActiveSubTab={setActiveSubTab}
+      />
 
-      {/* Main Content Area */}
       <div className="flex-1 flex flex-col overflow-hidden">
-        {/* Header */}
         <DashboardHeader />
-
-        {/* Content */}
         <main className="flex-1 overflow-y-auto p-6">
-          <DashboardContent activeTab={activeTab} />
+          <DashboardContent activeTab={activeTab} activeSubTab={activeSubTab} />
         </main>
       </div>
 
-      {/* WhatsApp Float Button */}
       <a
         href="https://wa.me/1234567890"
         target="_blank"
