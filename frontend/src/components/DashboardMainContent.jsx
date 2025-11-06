@@ -3,16 +3,16 @@ import { MessageSquare, Send, MessageCircle } from 'lucide-react';
 import { Card } from './ui/card';
 
 const DashboardMainContent = ({ activeTab }) => {
-  if (activeTab === 'dashboard' || activeTab === 'whatsapp') {
-    return (
-      <div className="p-8 max-w-7xl">
-        {/* WhatsApp Report Header */}
-        <div className="flex items-center space-x-3 mb-8">
-          <div className="w-8 h-8 rounded-lg bg-green-100 flex items-center justify-center">
-            <MessageSquare className="w-5 h-5 text-green-600" />
-          </div>
-          <h1 className="text-2xl font-bold text-gray-900">WhatsApp report</h1>
+  // All tabs show the same dashboard content (single scrollable page)
+  return (
+    <div className="p-8 max-w-7xl">
+      {/* WhatsApp Report Header */}
+      <div className="flex items-center space-x-3 mb-8">
+        <div className="w-8 h-8 rounded-lg bg-green-100 flex items-center justify-center">
+          <MessageSquare className="w-5 h-5 text-green-600" />
         </div>
+        <h1 className="text-2xl font-bold text-gray-900">WhatsApp report</h1>
+      </div>
 
         {/* Main Cards Grid */}
         <div className="grid lg:grid-cols-2 gap-6 mb-8">
