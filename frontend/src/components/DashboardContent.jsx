@@ -1,14 +1,11 @@
-import React, { useState } from 'react';
-import { MessageSquare, Send, AlertCircle, TrendingUp, Users, FileText, Upload, Download, Plus, Search, Filter, Calendar } from 'lucide-react';
+import React from 'react';
+import { MessageSquare, Send, AlertCircle, TrendingUp } from 'lucide-react';
 import { Card } from './ui/card';
-import { Button } from './ui/button';
-import { Input } from './ui/input';
-import { Textarea } from './ui/textarea';
-import { Badge } from './ui/badge';
+import * as WhatsAppSections from './WhatsAppSections';
+import * as TemplateSections from './TemplateSections';
+import { ContactsSection } from './ContactSection';
 
-const DashboardContent = ({ activeTab }) => {
-  const [messageText, setMessageText] = useState('');
-  const [searchQuery, setSearchQuery] = useState('');
+const DashboardContent = ({ activeTab, activeSubTab }) => {
 
   // Dashboard View
   if (activeTab === 'dashboard') {
