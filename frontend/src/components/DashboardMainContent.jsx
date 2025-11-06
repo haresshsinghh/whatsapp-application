@@ -164,7 +164,6 @@ const DashboardMainContent = ({ activeTab }) => {
             <div className="text-4xl font-bold text-green-600 mb-1">0</div>
             <p className="text-sm text-gray-600 font-medium">Messages</p>
           </Card>
-        </div>
       </div>
     </div>
   );
