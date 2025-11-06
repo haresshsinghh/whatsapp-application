@@ -1,9 +1,38 @@
 import React from 'react';
 import { MessageSquare, Send, MessageCircle } from 'lucide-react';
 import { Card } from './ui/card';
+import * as WhatsAppSections from './WhatsAppSections';
+import * as TemplateSections from './TemplateSections';
+import { ContactsSection } from './ContactSection';
 
-const DashboardMainContent = ({ activeTab }) => {
-  // All tabs show the same dashboard content (single scrollable page)
+const DashboardMainContent = ({ activeTab, activeSubTab }) => {
+  // Handle WhatsApp sections
+  if (activeTab === 'whatsapp') {
+    if (activeSubTab === 'profile') return <WhatsAppSections.ProfileSection />;
+    if (activeSubTab === 'bulk-messaging') return <WhatsAppSections.BulkMessagingSection />;
+    if (activeSubTab === 'autoresponder') return <WhatsAppSections.AutoresponderSection />;
+    if (activeSubTab === 'call-responder') return <WhatsAppSections.CallResponderSection />;
+    if (activeSubTab === 'message-history') return <WhatsAppSections.MessageHistorySection />;
+    if (activeSubTab === 'send-single') return <WhatsAppSections.SendSingleSection />;
+    if (activeSubTab === 'chatbot') return <WhatsAppSections.ChatbotSection />;
+    if (activeSubTab === 'export-participants') return <WhatsAppSections.ExportParticipantsSection />;
+    if (activeSubTab === 'link-generator') return <WhatsAppSections.LinkGeneratorSection />;
+    if (activeSubTab === 'api') return <WhatsAppSections.APISection />;
+    // Default to Report section
+  }
+
+  // Handle Template sections
+  if (activeTab === 'template') {
+    if (activeSubTab === 'button-template') return <TemplateSections.ButtonTemplateSection />;
+    if (activeSubTab === 'list-template') return <TemplateSections.ListTemplateSection />;
+  }
+
+  // Handle Contact section
+  if (activeTab === 'contact') {
+    return <ContactsSection />;
+  }
+
+  // Default: Dashboard or WhatsApp Report
   return (
     <div className="p-8 max-w-7xl">
       {/* WhatsApp Report Header */}
