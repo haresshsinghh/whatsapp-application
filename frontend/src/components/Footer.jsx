@@ -7,19 +7,9 @@ const Footer = () => {
     <footer className="bg-gray-900 text-gray-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
-          {/* Company Info */}
           <div>
-            <div className="flex items-center space-x-2 mb-6">
-              <span className="text-2xl font-bold text-white">Xpressdigital</span>
-              <div className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center">
-                <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z" />
-                </svg>
-              </div>
-            </div>
-            <p className="text-sm mb-6">
-              The simplest way to manage your successful digital marketing strategy with automation and real-time analytics.
-            </p>
+            <img src="/logo.png" alt="1Kliq" className="h-10 mb-6 brightness-0 invert" />
+            <p className="text-sm mb-6">The simplest way to manage your successful digital marketing strategy with automation and real-time analytics.</p>
             <div className="flex space-x-4">
               <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
                 <Facebook className="w-5 h-5" />
@@ -39,7 +29,6 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Products */}
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Products</h3>
             <ul className="space-y-3">
@@ -51,7 +40,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Company */}
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Company</h3>
             <ul className="space-y-3">
@@ -63,7 +51,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Legal */}
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Legal</h3>
             <ul className="space-y-3">
@@ -78,9 +65,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-sm text-gray-400">
-              © 2024 Xpressdigital. All rights reserved.
-            </p>
+            <p className="text-sm text-gray-400">© 2024 1Kliq. All rights reserved.</p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link to="/terms" className="text-sm hover:text-white transition-colors">Terms</Link>
               <Link to="/privacy" className="text-sm hover:text-white transition-colors">Privacy</Link>
