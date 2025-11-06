@@ -7,13 +7,41 @@ import { ContactsSection } from './ContactSection';
 
 const DashboardContent = ({ activeTab, activeSubTab }) => {
 
-  // Dashboard View
+  // WhatsApp Sections
+  if (activeTab === 'whatsapp') {
+    if (activeSubTab === 'report') return <WhatsAppSections.ReportSection />;
+    if (activeSubTab === 'profile') return <WhatsAppSections.ProfileSection />;
+    if (activeSubTab === 'bulk-messaging') return <WhatsAppSections.BulkMessagingSection />;
+    if (activeSubTab === 'autoresponder') return <WhatsAppSections.AutoresponderSection />;
+    if (activeSubTab === 'call-responder') return <WhatsAppSections.CallResponderSection />;
+    if (activeSubTab === 'message-history') return <WhatsAppSections.MessageHistorySection />;
+    if (activeSubTab === 'send-single') return <WhatsAppSections.SendSingleSection />;
+    if (activeSubTab === 'chatbot') return <WhatsAppSections.ChatbotSection />;
+    if (activeSubTab === 'export-participants') return <WhatsAppSections.ExportParticipantsSection />;
+    if (activeSubTab === 'link-generator') return <WhatsAppSections.LinkGeneratorSection />;
+    if (activeSubTab === 'api') return <WhatsAppSections.APISection />;
+    return <WhatsAppSections.ReportSection />;
+  }
+
+  // Template Sections
+  if (activeTab === 'template') {
+    if (activeSubTab === 'button-template') return <TemplateSections.ButtonTemplateSection />;
+    if (activeSubTab === 'list-template') return <TemplateSections.ListTemplateSection />;
+    return <TemplateSections.ButtonTemplateSection />;
+  }
+
+  // Contact Section
+  if (activeTab === 'contact') {
+    return <ContactsSection />;
+  }
+
+  // Dashboard View (Default)
   if (activeTab === 'dashboard') {
     return (
       <div className="space-y-6">
         <div className="flex items-center space-x-2">
           <MessageSquare className="w-6 h-6 text-green-600" />
-          <h2 className="text-2xl font-bold text-gray-900">WhatsApp report</h2>
+          <h2 className="text-2xl font-bold text-gray-900">Dashboard Overview</h2>
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
