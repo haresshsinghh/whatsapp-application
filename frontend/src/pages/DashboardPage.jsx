@@ -2,12 +2,11 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import DashboardSidebar from '../components/DashboardSidebar';
 import DashboardHeader from '../components/DashboardHeader';
-import DashboardContent from '../components/DashboardContent';
+import DashboardMainContent from '../components/DashboardMainContent';
 
 const DashboardPage = () => {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('dashboard');
-  const [activeSubTab, setActiveSubTab] = useState(null);
 
   useEffect(() => {
     const isAuthenticated = localStorage.getItem('isAuthenticated');
@@ -18,20 +17,16 @@ const DashboardPage = () => {
 
   return (
     <div className="flex h-screen bg-gray-50 overflow-hidden">
-      <DashboardSidebar 
-        activeTab={activeTab} 
-        setActiveTab={setActiveTab}
-        activeSubTab={activeSubTab}
-        setActiveSubTab={setActiveSubTab}
-      />
+      <DashboardSidebar activeTab={activeTab} setActiveTab={setActiveTab} />
 
       <div className="flex-1 flex flex-col overflow-hidden">
         <DashboardHeader />
-        <main className="flex-1 overflow-y-auto p-6">
-          <DashboardContent activeTab={activeTab} activeSubTab={activeSubTab} />
+        <main className="flex-1 overflow-y-auto">
+          <DashboardMainContent activeTab={activeTab} />
         </main>
       </div>
 
+      {/* WhatsApp Float Button */}
       <a
         href="https://wa.me/1234567890"
         target="_blank"
