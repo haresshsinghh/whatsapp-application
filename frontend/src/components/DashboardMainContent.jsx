@@ -166,16 +166,6 @@ const DashboardMainContent = ({ activeTab }) => {
           </Card>
         </div>
       </div>
-    );
-  }
-
-  // Other tabs - show coming soon
-  return (
-    <div className="p-8 flex items-center justify-center h-full">
-      <div className="text-center">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2 capitalize">{activeTab}</h2>
-        <p className="text-gray-600">This section is under development</p>
-      </div>
     </div>
   );
 };
