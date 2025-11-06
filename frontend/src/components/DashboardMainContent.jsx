@@ -144,10 +144,10 @@ const DashboardMainContent = ({ activeTab }) => {
             <div className="text-4xl font-bold text-green-600 mb-1">0</div>
             <p className="text-sm text-gray-600 font-medium">Messages</p>
           </Card>
-        </div>
+      </div>
 
-        {/* Autoresponder Section */}
-        <div>
+      {/* Autoresponder Section */}
+      <div>
           <div className="flex items-center space-x-3 mb-6">
             <div className="w-6 h-6 rounded-lg bg-blue-100 flex items-center justify-center">
               <svg className="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
