@@ -14,8 +14,8 @@ const DashboardMainContent = ({ activeTab }) => {
         <h1 className="text-2xl font-bold text-gray-900">WhatsApp report</h1>
       </div>
 
-        {/* Main Cards Grid */}
-        <div className="grid lg:grid-cols-2 gap-6 mb-8">
+      {/* Main Cards Grid */}
+      <div className="grid lg:grid-cols-2 gap-6 mb-8">
           {/* Message by month Card - Dark */}
           <Card className="relative overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 p-8 text-white">
             <div className="relative z-10">
