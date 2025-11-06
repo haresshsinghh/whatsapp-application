@@ -122,10 +122,10 @@ const DashboardMainContent = ({ activeTab }) => {
               <p className="text-sm text-red-700 font-medium">Messages</p>
             </Card>
           </div>
-        </div>
+      </div>
 
-        {/* Send via API Section */}
-        <div className="mb-8">
+      {/* Send via API Section */}
+      <div className="mb-8">
           <div className="flex items-center space-x-3 mb-6">
             <div className="w-6 h-6 rounded-lg bg-purple-100 flex items-center justify-center">
               <svg className="w-4 h-4 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
