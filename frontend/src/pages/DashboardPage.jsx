@@ -2,11 +2,12 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import DashboardSidebar from '../components/DashboardSidebar';
 import DashboardHeader from '../components/DashboardHeader';
-import DashboardMainContent from '../components/DashboardMainContent';
+import DashboardContent from '../components/DashboardContent';
 
 const DashboardPage = () => {
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState('dashboard');
+  const [activeTab, setActiveTab] = useState('whatsapp');
+  const [activeSubTab, setActiveSubTab] = useState('report');
 
   useEffect(() => {
     const isAuthenticated = localStorage.getItem('isAuthenticated');
@@ -17,12 +18,17 @@ const DashboardPage = () => {
 
   return (
     <div className="flex h-screen bg-gray-50 overflow-hidden">
-      <DashboardSidebar activeTab={activeTab} setActiveTab={setActiveTab} />
+      <DashboardSidebar 
+        activeTab={activeTab} 
+        setActiveTab={setActiveTab}
+        activeSubTab={activeSubTab}
+        setActiveSubTab={setActiveSubTab}
+      />
 
       <div className="flex-1 flex flex-col overflow-hidden">
         <DashboardHeader />
         <main className="flex-1 overflow-y-auto">
-          <DashboardMainContent activeTab={activeTab} />
+          <DashboardContent activeTab={activeTab} activeSubTab={activeSubTab} />
         </main>
       </div>
 
